@@ -1,0 +1,23 @@
+# created by virtualenv automatically
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Data & Logs (Самое важное для DE)
+data/
+*.parquet
+*.csv
+*.json
+*.log
+checkpoint/
+
+# OS
+.DS_Store
+Thumbs.db
